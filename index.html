@@ -97,11 +97,8 @@
 
   <p class="note">التطبيق للأندرويد. التثبيت من خارج المتجر محتاج تفعيل «السماح بتثبيت التطبيقات من مصادر غير معروفة» من إعدادات الموبايل.</p>
 </main>
-<script>
-fetch('version.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
-  if(d&&d.latest){var v=document.getElementById('ver');if(v)v.textContent=d.latest;}
-  if(d&&d.url){var a=document.getElementById('dl');if(a)a.href=d.url;}
-}).catch(function(){});
-</script>
+<!-- 2026-12-17 · الزر مثبّت على الإصدار المعتمد 6.00/vc332.
+     اتشال السكربت اللي كان بيقرأ version.json ويستبدل اللينك والرقم —
+     version.json بقى يخصّ بيلدات الاختبار ومش مصدر للنشر العام. -->
 </body>
 </html>
