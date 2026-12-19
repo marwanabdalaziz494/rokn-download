@@ -1,12 +1,12 @@
 {
-  "latest": "6.30",
-  "code": 404,
-  "url": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.30/rokn-6.30-vc404.apk",
-  "size": 132627582,
-  "note": "إصلاح الأذان + تذكيرات + تحديث سريع",
-  "bundleUrl": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.30/rokn-6.30-bundle.zip",
-  "bundleHash": "5e1bf9a82863a223d282af1b04abc319439c2d8fb98651a04e261a723294508d",
-  "bundleBuild": 1,
+  "latest": "6.31",
+  "code": 405,
+  "url": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.31/rokn-6.31-vc405.apk",
+  "size": 132631678,
+  "note": "حجم خط للتطبيق كله + استعداد لرمضان + إضافة ذكر",
+  "bundleUrl": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.31/rokn-6.31-bundle.zip",
+  "bundleHash": "47c557213de829d1127402a3ceea6714d7a33fd046b97811c016bbc340c49f52",
+  "bundleBuild": 2,
   "api": 2,
-  "bundleSize": 16589572
+  "bundleSize": 16594352
 }
