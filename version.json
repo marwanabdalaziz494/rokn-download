@@ -1,12 +1,12 @@
 {
-  "latest": "6.33",
-  "code": 407,
-  "url": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.33/rokn-6.33-vc407.apk",
+  "latest": "6.34",
+  "code": 408,
+  "url": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.34/rokn-6.34-vc408.apk",
   "size": 132643966,
-  "note": "استعداد لرمضان: جدول ٥١ يوم + أبواب الصيام + حجم الخط",
-  "bundleUrl": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.33/rokn-6.33-bundle.zip",
-  "bundleHash": "764d5364ce01477d40abd144860f9818ddf1443d353b92af11fe8a2091070ed7",
-  "bundleBuild": 3,
+  "note": "إصلاح أخطاء وإضافة ميزة جديدة",
+  "bundleUrl": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.34/rokn-6.34-bundle4-1a3249fd.zip",
+  "bundleHash": "ae0a85e88d4879732edc89be325839a426b26b18cf8209c30e4c94ba4f64c263",
+  "bundleBuild": 4,
   "api": 2,
-  "bundleSize": 16607030
+  "bundleSize": 16608166
 }
