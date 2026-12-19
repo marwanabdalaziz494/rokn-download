@@ -1,1 +1,12 @@
-{"latest":"6.29","code":403,"url":"https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.29/rokn-6.29-vc403.apk","size":132619390,"note":"إصلاح الأذان: الجدولة والكارت"}
+{
+  "latest": "6.30",
+  "code": 404,
+  "url": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.30/rokn-6.30-vc404.apk",
+  "size": 132627582,
+  "note": "إصلاح الأذان + تذكيرات + تحديث سريع",
+  "bundleUrl": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.30/rokn-6.30-bundle.zip",
+  "bundleHash": "5e1bf9a82863a223d282af1b04abc319439c2d8fb98651a04e261a723294508d",
+  "bundleBuild": 1,
+  "api": 2,
+  "bundleSize": 16589572
+}
