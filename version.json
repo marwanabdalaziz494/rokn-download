@@ -1,12 +1,12 @@
 {
-  "latest": "6.31",
-  "code": 405,
-  "url": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.31/rokn-6.31-vc405.apk",
-  "size": 132631678,
-  "note": "حجم خط للتطبيق كله + استعداد لرمضان + إضافة ذكر",
-  "bundleUrl": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.31/rokn-6.31-bundle.zip",
-  "bundleHash": "47c557213de829d1127402a3ceea6714d7a33fd046b97811c016bbc340c49f52",
-  "bundleBuild": 2,
+  "latest": "6.33",
+  "code": 407,
+  "url": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.33/rokn-6.33-vc407.apk",
+  "size": 132643966,
+  "note": "استعداد لرمضان: جدول ٥١ يوم + أبواب الصيام + حجم الخط",
+  "bundleUrl": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.33/rokn-6.33-bundle.zip",
+  "bundleHash": "764d5364ce01477d40abd144860f9818ddf1443d353b92af11fe8a2091070ed7",
+  "bundleBuild": 3,
   "api": 2,
-  "bundleSize": 16594352
+  "bundleSize": 16607030
 }
