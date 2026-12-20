@@ -3,5 +3,10 @@
   "code": 412,
   "url": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.38/rokn-6.38-vc412.apk",
   "size": 132799780,
-  "note": "إصلاحات تخطيط: القبلة، الإطار الذهبي، شريط التنقل، رجوع خط Cairo"
+  "note": "إصلاحات تخطيط: القبلة، الإطار الذهبي، شريط التنقل، رجوع خط Cairo",
+  "bundleUrl": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.38/rokn-6.38-bundle6-f822f577.zip",
+  "bundleHash": "f822f577bd5769b83a9c4fb3049f9a1a21d9d9cebb74f006f463f0260a9e1d0d",
+  "bundleBuild": 6,
+  "api": 2,
+  "bundleSize": 16995114
 }
