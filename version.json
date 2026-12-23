@@ -4,9 +4,9 @@
  "url": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.40/rokn-6.40-vc414.apk",
  "size": 132826581,
  "note": "إصلاح الأذان: كل بوابة رفض بقت تبلّغ بإشعار وتظهر في «تشخيص الأذان»، والأذان المتأخر بيضرب بدل ما يترفض، وإصلاح جدولة آخر دقيقة، واستثناء البطارية، وبانر صلاحيات في الرئيسية.",
- "bundleUrl": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.40-bundle8/rokn-6.40-bundle8-5249ed43.zip",
- "bundleHash": "5249ed439820e4f0d214afa09a4dc78eb88d5d6bb608c5a930e0544a6b07b148",
- "bundleBuild": 8,
+ "bundleUrl": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.40-bundle9/rokn-6.40-bundle9-8703f779.zip",
+ "bundleHash": "8703f779534967599565790d2b86e4e4de767105e3eb41e33dfb852376759a2e",
+ "bundleBuild": 9,
  "api": 2,
- "bundleSize": 17208477
+ "bundleSize": 17217782
 }
