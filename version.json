@@ -1,12 +1,7 @@
 {
- "latest": "6.45",
- "code": 419,
- "url": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.45/rokn-6.45-vc419-nosplash.apk",
- "size": 134853759,
- "note": "رجوع لواجهة مستقرة: تحديث الويب بيرجّع التطبيق لنسخة الويب اللي كانت شغالة.",
- "bundleUrl": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.45/rokn-web-b12.zip",
- "bundleHash": "e24a4fafe86f87db0ae4acc6c6c5cb1ac3fd9dd02c9396816e6c2b7f46a990d7",
- "bundleBuild": 12,
- "bundleSize": 16763911,
- "api": 2
+ "latest": "6.40",
+ "code": 414,
+ "url": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.40/rokn-6.40-vc414.apk",
+ "size": 132826581,
+ "note": "النسخة المستقرة: إصلاح الأذان — كل بوابة رفض بقت تبلّغ، والأذان المتأخر بيضرب، واستثناء البطارية، وبانر صلاحيات."
 }
