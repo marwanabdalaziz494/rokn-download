@@ -3,10 +3,10 @@
  "code": 419,
  "url": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.45/rokn-6.45-vc419-nosplash.apk",
  "size": 134853759,
- "note": "تحديث الويب الجديد: نفس تحسينات 6.44 بقت متاحة كتحديث صغير جوه التطبيق.",
- "bundleUrl": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.45/rokn-web-b11.zip",
- "bundleHash": "70d49ee14145335604cf1db16c2abab0f702b4213f9244caab7aa5d7772cb30d",
- "bundleBuild": 11,
- "bundleSize": 18774336,
+ "note": "رجوع لواجهة مستقرة: تحديث الويب بيرجّع التطبيق لنسخة الويب اللي كانت شغالة.",
+ "bundleUrl": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.45/rokn-web-b12.zip",
+ "bundleHash": "e24a4fafe86f87db0ae4acc6c6c5cb1ac3fd9dd02c9396816e6c2b7f46a990d7",
+ "bundleBuild": 12,
+ "bundleSize": 16763911,
  "api": 2
 }
