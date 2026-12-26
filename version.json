@@ -1,12 +1,7 @@
 {
- "latest": "6.43",
- "code": 417,
- "url": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.43/rokn-6.43-vc417.apk",
- "size": 134819638,
- "note": "زر «أضف» بقى شغال في كل الشاشات (المهام، العادات، المشتريات، الملاحظات): مش بيتقفل ولا بيبهت، ولو الحقل فاضي بيطلّع تنبيه بدل ما يضيف.",
- "bundleUrl": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.40-bundle10/rokn-6.40-bundle10-c6ef5fa1.zip",
- "bundleHash": "c6ef5fa1f6f74648f04a47a983b108c6e9cf13f753a4d52c1675045dbd76b673",
- "bundleBuild": 10,
- "api": 2,
- "bundleSize": 18974607
+ "latest": "6.44",
+ "code": 418,
+ "url": "https://github.com/marwanabdalaziz494/rokn-download/releases/download/v6.44/rokn-6.44-vc418.apk",
+ "size": 135668071,
+ "note": "التنقل اتصلح: زر الرجوع بقى بيرجّعك لنفس المكان اللي جيت منه (التاب للرئيسية، وأي شاشة داخلية للمزيد)، والجولة التعريفية مبقتش تفتح لوحدها، والتطبيق بقى أخف: تعديلات الشاشة الرئيسية نزلت من 75 لـ3 في ٣ ثواني."
 }
